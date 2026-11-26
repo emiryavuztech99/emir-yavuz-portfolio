@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://emiryavuztech99.github.io/emir-yavuz-portfolio/sitemap.xml
